@@ -9,8 +9,8 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Gustavo Meroni | Senior AI Front-end Engineer",
-  description: "Portfólio de alta performance focado em experiências digitais imersivas e arquitetura escalável.",
+  title: "Gustavo Meroni | Creative Developer",
+  description: "Personal Lab Portfolio",
 };
 
 export default function RootLayout({
